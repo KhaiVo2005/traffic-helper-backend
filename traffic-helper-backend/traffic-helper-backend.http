@@ -1,0 +1,6 @@
+@traffic_helper_backend_HostAddress = http://localhost:5067
+
+GET {{traffic_helper_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
